@@ -3,3 +3,7 @@ swxsoc @ git+https://github.com/swxsoc/swxsoc.git@main
 swxsoc[tracker] @ git+https://github.com/swxsoc/swxsoc.git@main
 gdctb_craft @ git+https://github.com/GDC-Trailblazer/gdctb_craft.git
 gdctb_cape_eea @ git+https://github.com/GDC-Trailblazer/gdctb_cape_eea.git
+gdctb_mosaic @ git+https://github.com/GDC-Trailblazer/gdctb_mosaic.git
+gdctb_nemisis @ git+https://github.com/GDC-Trailblazer/gdctb_nemisis.git
+gdctb_spp @ git+https://github.com/GDC-Trailblazer/gdctb_spp.git
+gdctb_tps @ git+https://github.com/GDC-Trailblazer/gdctb_tps.git

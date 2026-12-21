@@ -45,11 +45,11 @@ def s3_client(aws_credentials, mock_aws):
         # PADRE Craft - No Calibration Expected
         ("padre", "meddea", "padre_get_CUBEADCS_GEN2_OP_STATUS_APP_Data_1761936771334_1762106179414.csv", 0, None),
         # PADRE MEDDEA Photon File
-        ("padre", "meddea", "padreMDA0_240916122901.dat", 1, "padre_meddea_l0_photon_20240916T122901_v1.0.0.fits"),
+        ("padre", "meddea", "padreMDA0_240916122901.dat", 1, "padre_meddea_l0_photon_20240916T122906_v1.0.0.fits"),
         # PADRE MEDDEA Spectrum 
-        ("padre", "meddea", "padreMDA2_240916122851.dat", 1, "padre_meddea_l0_spectrum_20240916T122851_v1.0.0.fits"),
+        ("padre", "meddea", "padreMDA2_240916122851.dat", 1, "padre_meddea_l0_spectrum_20240916T122856_v1.0.0.fits"),
         # PADRE MEDDEA Housekeeping
-        ("padre", "meddea", "padreMDU8_240916122904.dat", 1, "padre_meddea_l0_housekeeping_20240916T122904_v1.0.0.fits"),
+        ("padre", "meddea", "padreMDU8_240916122904.dat", 1, "padre_meddea_l0_housekeeping_20240916T122909_v1.0.0.fits"),
         # REACH - UDL JSON Download
         ("swxsoc_pipeline", "reach", "REACH-ALL_20251201T013010_20251205T060517.json", 1, "reach_all_l1c_prelim_20251201T000000_v1.0.0.cdf"),
         # REACH - UDL CSV Download - Single Spacecraft

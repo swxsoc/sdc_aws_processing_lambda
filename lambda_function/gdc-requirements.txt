@@ -1,0 +1,9 @@
+psycopg2-binary
+swxsoc @ git+https://github.com/swxsoc/swxsoc.git@main
+swxsoc[tracker] @ git+https://github.com/swxsoc/swxsoc.git@main
+gdc_craft @ git+https://github.com/Geospace-Dynamics-Constellation/gdc_craft.git
+gdc_cape_eea @ git+https://github.com/Geospace-Dynamics-Constellation/gdc_cape_eea.git
+gdc_mosaic @ git+https://github.com/Geospace-Dynamics-Constellation/gdc_mosaic.git
+gdc_nemisis @ git+https://github.com/Geospace-Dynamics-Constellation/gdc_nemisis.git
+gdc_spp @ git+https://github.com/Geospace-Dynamics-Constellation/gdc_spp.git
+gdc_tps @ git+https://github.com/Geospace-Dynamics-Constellation/gdc_tps.git
